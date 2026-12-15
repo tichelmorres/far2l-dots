@@ -1,8 +1,8 @@
 [SavedHistory]
-Extras="/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/2besita/C/たど\n/home/tichelmorres/2besita/C/たど\n/etc/nixos\n/etc/nixos\n/home/tichelmorres/.config/dwl-stuff/theme\n/etc/nixos\n/home/tichelmorres/2besita/C/CSES/Introductory\n/home/tichelmorres/2besita/C/CSES/Introductory\n/home/tichelmorres/2besita/C/CSES/Introductory\n/home/tichelmorres/2besita/C/たど"
+Extras="/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l/settings\n/home/tichelmorres/.config/far2l/settings\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/.config/far2l\n/home/tichelmorres/2besita/C/たど\n/home/tichelmorres/2besita/C/たど\n/etc/nixos\n/etc/nixos\n/home/tichelmorres/.config/dwl-stuff/theme\n/etc/nixos\n/home/tichelmorres/2besita/C/CSES/Introductory\n/home/tichelmorres/2besita/C/CSES/Introductory\n/home/tichelmorres/2besita/C/CSES/Introductory\n/home/tichelmorres/2besita/C/たど"
 HistoryCount=512
-Lines="git add . && git commit -a -m "far2l config yay"\ngit init\nedit:palette.ini\nedit:たど.txt\nedit:main.c\nedit:dwl-config.h\nedit:dwlb-config.h\nedit:colors\nedit:configuration.nix\nedit:chessboard_and_queens.c\nedit:grid_path_description.c\ngrid_path_description.c\nmain.c"
-Locks=0000000000000
+Lines="git add . && git commit -a -m "far2l config yay"\ncd ..\nedit:key_macros.ini\nedit:.gitignore\ngit remote add origin https://github.com/tichelmorres/far2l-dots.git\ngit remote add https://github.com/tichelmorres/far2l-dots.git\ngit init\nedit:palette.ini\nedit:たど.txt\nedit:main.c\nedit:dwl-config.h\nedit:dwlb-config.h\nedit:colors\nedit:configuration.nix\nedit:chessboard_and_queens.c\nedit:grid_path_description.c\ngrid_path_description.c\nmain.c"
+Locks=000000000000000000
 Position=-1
-Times=001b7d24b98cdd01 0086c219b98cdd01 001e3910b98cdd01 806b5201b98cdd01 80b78dfcb88cdd01 80f9e26fb88cdd01 0028c535b78cdd01 000c7727b78cdd01 8051e1e8b68cdd01 80005947b48cdd01 800c49f6b38cdd01 802d5d17b38cdd01 80afd0a5b18cdd01
+Times=80df251cbb8cdd01 000e3513bb8cdd01 80fcf8bdba8cdd01 80ffb4a9ba8cdd01 0031535bb98cdd01 006f674fb98cdd01 0086c219b98cdd01 001e3910b98cdd01 806b5201b98cdd01 80b78dfcb88cdd01 80f9e26fb88cdd01 0028c535b78cdd01 000c7727b78cdd01 8051e1e8b68cdd01 80005947b48cdd01 800c49f6b38cdd01 802d5d17b38cdd01 80afd0a5b18cdd01
 
