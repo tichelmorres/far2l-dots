@@ -14,8 +14,8 @@ Position=-1
 Times=00ae00d7b88cdd01 80f2b8d3b78cdd01
 
 [SavedDialogHistory/NewEdit]
-Lines=.gitignore
-Locks=0
+Lines="apartments.c\na/a.tct\n.gitignore"
+Locks=000
 Position=-1
-Times=80f16071b98cdd01
+Times=80eefb2bd08cdd01 004a3c24d08cdd01 80f16071b98cdd01
 
