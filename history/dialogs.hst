@@ -8,14 +8,26 @@ Times=00090777b28cdd01
 HistoryCount=512
 
 [SavedDialogHistory/SearchText]
-Lines="mod\nemacs"
-Locks=00
+Lines="#000060\nbackground\nhinstance\nartist\nwayfreeze\nncurses\nmod\nemacs"
+Locks=00000000
 Position=-1
-Times=00ae00d7b88cdd01 80f2b8d3b78cdd01
+Times=00e0396d5c8ddd01 0097ba5d5c8ddd01 0009d08c5a8ddd01 8054b2255a8ddd01 80581078fb8cdd01 00cab0f6ea8cdd01 00ae00d7b88cdd01 80f2b8d3b78cdd01
 
 [SavedDialogHistory/NewEdit]
-Lines="apartments.c\na/a.tct\n.gitignore"
-Locks=000
+Lines="hmh.cpp\nshell.nix\ntest.c\nferris_wheel.c\nnc.c\napartments.c\na/a.tct\n.gitignore"
+Locks=00000000
 Position=-1
-Times=80eefb2bd08cdd01 004a3c24d08cdd01 80f16071b98cdd01
+Times=005d06f3558ddd01 80475ced548ddd01 80fb6af6f78cdd01 00476c99f18cdd01 80f3cca9ea8cdd01 80eefb2bd08cdd01 004a3c24d08cdd01 80f16071b98cdd01
+
+[SavedDialogHistory/NewFolder]
+Lines="handmade_hero\nC++"
+Locks=00
+Position=-1
+Times=806666e7548ddd01 808570e1548ddd01
+
+[SavedDialogHistory/Copy]
+Lines=/home/tichelmorres/.config/rmpc/themes/
+Locks=0
+Position=-1
+Times=802c4737598ddd01
 
