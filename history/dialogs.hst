@@ -8,22 +8,22 @@ Times=00090777b28cdd01
 HistoryCount=512
 
 [SavedDialogHistory/SearchText]
-Lines="#000060\nbackground\nhinstance\nartist\nwayfreeze\nncurses\nmod\nemacs"
-Locks=00000000
+Lines="NAME_SIZE\n#000060\nbackground\nhinstance\nartist\nwayfreeze\nncurses\nmod\nemacs"
+Locks=000000000
 Position=-1
-Times=00e0396d5c8ddd01 0097ba5d5c8ddd01 0009d08c5a8ddd01 8054b2255a8ddd01 80581078fb8cdd01 00cab0f6ea8cdd01 00ae00d7b88cdd01 80f2b8d3b78cdd01
+Times=00ce2d074b91dd01 00e0396d5c8ddd01 0097ba5d5c8ddd01 0009d08c5a8ddd01 8054b2255a8ddd01 80581078fb8cdd01 00cab0f6ea8cdd01 00ae00d7b88cdd01 80f2b8d3b78cdd01
 
 [SavedDialogHistory/NewEdit]
-Lines="C.c\nB.c\ntemplate.c\nA.c\nhmh.cpp\nshell.nix\ntest.c\nferris_wheel.c\nnc.c\napartments.c\na/a.tct\n.gitignore"
-Locks=000000000000
+Lines="hmap.c\nps.nix\nps.shell\nC.c\nB.c\ntemplate.c\nA.c\nhmh.cpp\nshell.nix\ntest.c\nferris_wheel.c\nnc.c\napartments.c\na/a.tct\n.gitignore"
+Locks=000000000000000
 Position=-1
-Times=800c37e88f8fdd01 801a2626428edd01 00696a483f8edd01 008eec193f8edd01 005d06f3558ddd01 80475ced548ddd01 80fb6af6f78cdd01 00476c99f18cdd01 80f3cca9ea8cdd01 80eefb2bd08cdd01 004a3c24d08cdd01 80f16071b98cdd01
+Times=003bbb373e91dd01 000d850ca690dd01 801c8a09a690dd01 800c37e88f8fdd01 801a2626428edd01 00696a483f8edd01 008eec193f8edd01 005d06f3558ddd01 80475ced548ddd01 80fb6af6f78cdd01 00476c99f18cdd01 80f3cca9ea8cdd01 80eefb2bd08cdd01 004a3c24d08cdd01 80f16071b98cdd01
 
 [SavedDialogHistory/NewFolder]
-Lines="0004\nCodeforces\nhandmade_hero\nC++"
-Locks=0000
+Lines="hmap\n0004\nCodeforces\nhandmade_hero\nC++"
+Locks=00000
 Position=-1
-Times=80165e133f8edd01 00242cb83e8edd01 806666e7548ddd01 808570e1548ddd01
+Times=00754c2a9a90dd01 80165e133f8edd01 00242cb83e8edd01 806666e7548ddd01 808570e1548ddd01
 
 [SavedDialogHistory/Copy]
 Lines=/home/tichelmorres/.config/rmpc/themes/
